@@ -129,7 +129,7 @@ body.dark-theme {
 }
 
 body.dark-theme .card {
-    background: rgba(30, 41, 59, 0.80);
+    background: rgba(30, 41, 59, 0.95);
     border: 1px solid rgba(92, 107, 192, 0.3);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 }
